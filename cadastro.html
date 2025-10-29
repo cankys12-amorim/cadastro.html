@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Agente</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Cadastro de Agente Paranormal</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="cadastro.html">Cadastro</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <article>
+        <h2>Crie seu Agente</h2>
+        <form id="formAgente">
+          <label for="nome">Nome do Agente:</label>
+          <input type="text" id="nome" name="nome" required aria-label="Campo de nome do agente">
+
+          <label for="classe">Classe:</label>
+          <select id="classe" name="classe" required>
+            <option value="">Selecione...</option>
+            <option value="Combatente">Combatente</option>
+            <option value="Ocultista">Ocultista</option>
+            <option value="Especialista">Especialista</option>
+          </select>
+
+          <label for="nivel">Nível de Paranormalidade:</label>
+          <input type="number" id="nivel" name="nivel" min="1" max="10" aria-label="Campo de nível de paranormalidade">
+
+          <button type="button" id="btnCadastrar">Cadastrar</button>
+        </form>
+
+        <div id="resultado"></div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 - Ordem Paranormal Estudantil</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
